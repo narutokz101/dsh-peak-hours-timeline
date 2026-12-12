@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek billing timeline",
+    "description": "Adds a billing clock under the message composer. Collapsed, one line gives the current rate window (off-peak, half price / peak, full price), the deepseek-flash output price right now, a 24-hour timeline with the peak windows shaded and a marker at the current time, and a countdown to the next switch; within 10 minutes of a boundary it adds a boundary-warning label. Opening the panel shows a one-line verdict on whether waiting pays off, a seven-day outlook of mini timelines with each day's peak hours labelled and clickable to change the detail below, the selected day's timeline with hour ticks and a price caption per window, a hover reading of both models' prices at any moment, and the full peak and off-peak price table for deepseek-flash and deepseek-v4-pro. Peak is Beijing time Monday to Friday 09:00-12:00 and 14:00-18:00, excluding Chinese public holidays; holidays are checked before the weekday, so a make-up Saturday still counts as a weekend. Holidays are covered through 2027 and the panel says so once that data runs out. It reads the local clock only: no request, no token accounting, no session data.",
+    "detail": "docs/DETAIL.md"
+  }
+}

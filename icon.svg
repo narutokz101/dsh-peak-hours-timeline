@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Peak and off-peak billing timeline">
+  <defs>
+    <clipPath id="dsph-icon-bar">
+      <rect x="3" y="15" width="30" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#dsph-icon-bar)">
+    <rect x="3" y="15" width="30" height="9" fill="#2F9E7E"/>
+    <rect x="14.25" y="15" width="3.75" height="9" fill="#DFA43C"/>
+    <rect x="20.5" y="15" width="5" height="9" fill="#DFA43C"/>
+  </g>
+  <rect x="15.75" y="15" width="2" height="9" fill="#FFFFFF" opacity="0.92" stroke="#1F2937" stroke-opacity="0.35" stroke-width="0.5"/>
+  <circle cx="16.75" cy="11.4" r="2.4" fill="#FFFFFF" stroke="#1F2937" stroke-opacity="0.45" stroke-width="0.9"/>
+</svg>

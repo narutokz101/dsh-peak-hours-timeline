@@ -1,0 +1,62 @@
+{
+  "name": "dsh-peak-hours-timeline",
+  "version": "1.0.0",
+  "description": "DeepSeek peak and off-peak billing timeline under the message composer: current rate window, live price, a seven-day outlook, and a countdown to the next switch. Client-only, no network requests.",
+  "license": "MIT",
+  "author": "narutokz101",
+  "type": "module",
+  "homepage": "https://github.com/narutokz101/dsh-peak-hours-timeline#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narutokz101/dsh-peak-hours-timeline.git"
+  },
+  "bugs": {
+    "url": "https://github.com/narutokz101/dsh-peak-hours-timeline/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "peak-hours",
+    "pricing",
+    "timeline"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/rule.test.mjs && node test/render.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
